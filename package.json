@@ -1,0 +1,31 @@
+{
+  "name": "smart-store-blocks",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "wp-scripts start",
+    "build": "wp-scripts build",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/wordpress__api-fetch": "^3.2.4",
+    "@types/wordpress__block-editor": "^14.21.5",
+    "@types/wordpress__blocks": "^12.5.18",
+    "@types/wordpress__components": "^23.0.12",
+    "@types/wordpress__data": "^6.0.2",
+    "@types/wordpress__element": "^2.4.1",
+    "@types/wordpress__i18n": "^3.4.0",
+    "@wordpress/scripts": "^31.2.0"
+  },
+  "dependencies": {
+    "@wordpress/api-fetch": "^7.37.0"
+  }
+}

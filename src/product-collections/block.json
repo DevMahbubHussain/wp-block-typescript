@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "smart-store/product-collections",
+  "version": "0.1.0",
+  "title": "smart-product",
+  "category": "widgets",
+  "icon": "smiley",
+  "description": "Simple WooCommerce Product Grid.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "columns": {
+      "type": "number",
+      "default": 3
+    },
+    "rows": {
+      "type": "number",
+      "default": 2
+    },
+    "categoryIds": {
+      "type": "array",
+      "default": []
+    },
+    "numberOfItems": {
+      "type": "number",
+      "default": 6
+    },
+    "OrderBy": {
+      "type": "string",
+      "default": "date"
+    },
+    "selectedCategory": {
+            "type": "number",
+            "default": 0
+        }
+  },
+  "textdomain": "smart-store",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}
